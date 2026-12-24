@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>Caleb Chess</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="eyebrow">PLAY • THINK • IMPROVE</div>
+      <h1>♟ Caleb Chess</h1>
+      <p class="subtitle">Play against Stockfish 18</p>
+    </header>
+
+    <section class="panel settings">
+      <label>Play as
+        <select id="side">
+          <option value="w">White</option>
+          <option value="b">Black</option>
+        </select>
+      </label>
+      <label>Difficulty
+        <select id="level">
+          <option value="4">Easy</option>
+          <option value="8" selected>Normal</option>
+          <option value="12">Strong</option>
+          <option value="16">Very strong</option>
+        </select>
+      </label>
+      <button id="newGame" class="secondary">New game</button>
+    </section>
+
+    <section class="game">
+      <div class="statusline">
+        <span id="status">Loading chess rules…</span>
+        <span id="engineStatus" class="engine-status">Engine not connected</span>
+      </div>
+      <div id="board" class="board" aria-label="Chess board"></div>
+      <div class="controls">
+        <button id="undo" class="secondary">↶ Undo</button>
+        <button id="flip" class="secondary">⇅ Flip board</button>
+        <button id="resign" class="danger">Resign</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Moves</h2>
+      <ol id="moves" class="moves"></ol>
+      <p id="message" class="message">Add the Stockfish 18 engine files to the engine folder to play against the bot.</p>
+    </section>
+    <footer>Caleb Chess · Stockfish 18 · Runs in your browser</footer>
+  </main>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
