@@ -1,4 +1,4 @@
-#♟️ Caleb Chess
+♟️ Caleb Chess
 
 Welcome to Caleb Chess!
 
