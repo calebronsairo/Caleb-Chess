@@ -1,2 +1,32 @@
-# Caleb-Chess
-A powerful chess platform featuring custom chess engines, Stockfish integration, interactive gameplay, and chess analysis. Built for chess enthusiasts who want to play, analyze, and improve.
+#♟️ Caleb Chess
+
+Welcome to Caleb Chess!
+
+A chess platform featuring interactive gameplay, custom chess engines, and chess analysis.
+
+Features
+
+- ♟️ Play chess
+- 🤖 Play against a chess engine
+- 🧠 Custom Caleb Ultimate engine
+- 🔍 Chess analysis
+- 📱 Mobile-friendly interface
+
+Technologies
+
+- HTML
+- CSS
+- JavaScript
+- UCI Chess Engine
+
+Website
+
+https://calebchess.vercel.app
+
+Developer
+
+Caleb Ronsairo
+
+---
+
+Made with ♟️ by Caleb.
