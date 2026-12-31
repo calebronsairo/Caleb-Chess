@@ -1,10 +1,10 @@
-♟️ Caleb Chess
+# ♟️ Caleb Chess
 
 Welcome to Caleb Chess!
 
 A chess platform featuring interactive gameplay, custom chess engines, and chess analysis.
 
-Features
+## Features
 
 - ♟️ Play chess
 - 🤖 Play against a chess engine
@@ -13,20 +13,20 @@ Features
 - 📱 Mobile-friendly interface
 - 🌐 Online and local hosting
 
-Technologies
+## Technologies
 
 - HTML
 - CSS
 - JavaScript
 - UCI Chess Engine
 
-🌐 Website
+## 🌐 Website
 
 Play online:
 
 https://calebchess.vercel.app
 
-📱 How to Run Locally (Android)
+## 📱 How to Run Locally (Android)
 
 You can run Caleb Chess directly on your Android device using a web server app.
 
@@ -62,7 +62,7 @@ Caleb Chess can work without an internet connection when all required files and 
 
 For offline engine support, make sure the Stockfish JavaScript, WASM, worker, and other required files are available locally.
 
-💻 Online vs Local
+## 💻 Online vs Local
 
 Version|Address
 Online:https://calebchess.vercel.app
@@ -72,7 +72,7 @@ Online: Hosted on Vercel.
 
 Local: Hosted directly on your device using an HTTP server app.
 
-Developer
+## Developer
 
 Caleb Ronsairo
 
