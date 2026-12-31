@@ -64,9 +64,9 @@ For offline engine support, make sure the Stockfish JavaScript, WASM, worker, an
 
 💻 Online vs Local
 
-Version|
-Online| https://calebchess.vercel.app
-Local| http://localhost:8080/
+Version|Address
+Online:https://calebchess.vercel.app
+Local:http://localhost:8080/
 
 Online: Hosted on Vercel.
 
