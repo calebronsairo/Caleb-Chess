@@ -48,7 +48,7 @@ Setup Instructions
 7. Set the HTTP port to "8080".
 8. Start the web server.
 
-Open Caleb Chess
+## Open Caleb Chess
 
 Visit this address in your browser:
 
@@ -56,7 +56,7 @@ http://localhost:8080/
 
 Your local Caleb Chess website should now load!
 
-Offline Mode
+### Offline Mode
 
 Caleb Chess can work without an internet connection when all required files and dependencies are stored locally.
 
